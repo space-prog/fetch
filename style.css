@@ -1,0 +1,48 @@
+#body, #body1 {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 4 карточки в ряд */
+    gap: 16px;
+    padding: 16px;
+    font-family: sans-serif;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+    text-align: center;
+}
+
+.userId {
+    display: flex;
+    width: 50px;
+    height: 50px;
+    background-color: #c0301a;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: 600;
+}
+
+.flex {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
